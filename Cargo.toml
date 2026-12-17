@@ -1,0 +1,8 @@
+[package]
+name = "ess75-analog-sdk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ctrlc = "3.5.4"
+hidapi = "2.6.7"
