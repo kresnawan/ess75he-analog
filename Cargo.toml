@@ -6,3 +6,4 @@ edition = "2024"
 [dependencies]
 ctrlc = "3.5.4"
 hidapi = "2.6.7"
+keyboard-types = "0.8.3"
